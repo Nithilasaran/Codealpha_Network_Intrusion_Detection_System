@@ -1,0 +1,28 @@
+NETWORK INTRUSION DETECTION SYSTEM
+
+OBJECTIVE
+
+To monitor network traffic continuously and detect suspicious activities using predefined detection rules.
+
+IMPLEMENTATION
+
+The system captures network packets using the Scapy library and analyzes source IP addresses.
+
+DETECTION RULE
+
+If more than 20 packets are detected from the same source IP within the monitoring period, the system generates an alert.
+
+ALERT MECHANISM
+
+Detected intrusions are displayed on the screen and stored in alerts.log for future analysis.
+
+FEATURES
+
+1. Real-time traffic monitoring
+2. Intrusion detection
+3. Alert generation
+4. Event logging
+
+CONCLUSION
+
+The project demonstrates the basic working principles of a Network Intrusion Detection System and provides practical exposure to network monitoring and cybersecurity concepts.
